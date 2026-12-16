@@ -1,0 +1,102 @@
+\<!DOCTYPE html>
+
+\<html lang="en"> \<head> \<meta charset="UTF-8"> \<meta name="viewport" content="width=device-width, initial-scale=1.0"> \<title>11:11 | For My Love ♡\</title>
+
+\<link href="[https://fonts.googleapis.com/css2?family=Playfair+Display\:ital,wght@0,500;0,600;1,500&family=Poppins\:wght@300;400;500;600&display=swap](https://fonts.googleapis.com/css2?family=Playfair+Display\:ital,wght@0,500;0,600;1,500\&family=Poppins\:wght@300;400;500;600\&display=swap)" rel="stylesheet">
+
+\<style> \* {     margin: 0;     padding: 0;     box-sizing: border-box; }  body {     min-height: 100vh;     font-family: 'Poppins', sans-serif;     background: linear-gradient(135deg, #eaf8ff, #c5e8ff, #a6d9f7);     display: flex;     justify-content: center;     align-items: center;     overflow-x: hidden;     padding: 30px 15px;     color: #456b88; }  .container {     width: 100%;     max-width: 700px;     text-align: center;     position: relative;     z-index: 2; }  .top-text {     font-size: 11px;     letter-spacing: 4px;     text-transform: uppercase;     color: #639fc5;     margin-bottom: 12px; }  h1 {     font-family: 'Playfair Display', serif;     font-size: clamp(36px, 7vw, 55px);     color: #397da9;     font-weight: 600; }  .subtitle {     font-size: 13px;     margin-top: 12px;     margin-bottom: 45px;     color: #6085a0; }  /\* ENVELOPE \*/  .envelope-button {     border: none;     background: none;     cursor: pointer;     width: min(85%, 380px);     -webkit-tap-highlight-color: transparent; }  .envelope {     width: 100%;     height: 230px;     position: relative;     filter: drop-shadow(0 15px 20px rgba(58, 119, 160, .2));     transition: transform .4s ease; }  .envelope-button\:hover .envelope {     transform: translateY(-8px); }  .back {     position: absolute;     inset: 0;     background: #80bde4;     border-radius: 10px; }  .paper {     position: absolute;     width: 85%;     height: 85%;     left: 7.5%;     bottom: 8px;     background: #fff;     border-radius: 7px;     transition: transform .9s ease; }  .paper::after {     content: "♡";     position: absolute;     top: 35px;     left: 50%;     transform: translateX(-50%);     font-size: 45px;     color: #8bc5e9; }  .front {     position: absolute;     inset: 0;     background: linear-gradient(135deg, #a9dafa, #70b2df);     clip-path: polygon(0 0, 50% 57%, 100% 0, 100% 100%, 0 100%);     border-radius: 0 0 10px 10px; }  .flap {     position: absolute;     inset: 0;     background: linear-gradient(135deg, #d0edff, #96cbed);     clip-path: polygon(0 0, 100% 0, 50% 60%);     transform-origin: top;     transition: transform .7s ease;     z-index: 3; }  .heart-seal {     position: absolute;     z-index: 4;     top: 58%;     left: 50%;     transform: translate(-50%, -50%);     background: #559aca;     color: white;     width: 48px;     height: 48px;     border-radius: 50%;     display: flex;     align-items: center;     justify-content: center;     font-size: 25px;     border: 2px solid #dff4ff;     transition: opacity .3s; }  .tap {     margin-top: 25px;     font-size: 12px;     color: #4c87b0;     letter-spacing: 1px;     animation: pulse 1.8s infinite; }  /\* OPENING \*/  .envelope-button.opened {     pointer-events: none; }  .opened .flap {     transform: rotateX(180deg);     z-index: 0; }  .opened .paper {     transform: translateY(-115px); }  .opened .heart-seal {     opacity: 0; }  /\* LETTER \*/  .letter-container {     display: none;     margin: 35px auto 0;     text-align: left;     opacity: 0;     transform: translateY(30px); }  .letter-container.show {     display: block;     animation: fadeIn 1.2s .3s forwards; }  .letter {     position: relative;     padding: clamp(25px, 6vw, 48px);     background: rgba(255,255,255,.95);     border: 1px solid white;     border-radius: 18px;     box-shadow: 0 15px 45px rgba(60, 120, 160, .15); }  .letter::after {     content: "♡";     position: absolute;     right: 22px;     top: 15px;     color: #b5def5;     font-size: 32px; }  .letter-date {     color: #75a9cb;     font-size: 10px;     font-weight: 600;     letter-spacing: 3px;     text-transform: uppercase;     margin-bottom: 20px; }  .letter h2 {     font-family: 'Playfair Display', serif;     color: #397da9;     font-size: clamp(26px, 5vw, 37px);     margin-bottom: 25px; }  .letter p {     font-size: 14px;     line-height: 2;     color: #526f85;     margin-bottom: 20px; }  .signature {     font-family: 'Playfair Display', serif;     font-style: italic;     color: #397da9 !important;     font-size: 20px !important;     margin-top: 25px; }  .last-line {     text-align: center;     color: #639fc5;     font-family: 'Playfair Display', serif;     font-style: italic;     border-top: 1px solid #dceffc;     padding-top: 22px;     margin-top: 25px;     font-size: 16px; }  /\* FLOATING HEARTS \*/  .floating {     position: fixed;     bottom: -30px;     color: rgba(255,255,255,.9);     pointer-events: none;     z-index: 1;     animation: floatUp linear forwards; }  @keyframes floatUp {     to {         transform: translateY(-110vh) rotate(30deg);         opacity: 0;     } }  @keyframes pulse {     50% {         opacity: .5;         transform: translateY(-3px);     } }  @keyframes fadeIn {     to {         opacity: 1;         transform: translateY(0);     } }  .footer {     font-size: 11px;     color: #6797b7;     margin-top: 20px; }  @media(max-width: 480px) {     .envelope {         height: 195px;     }      .letter p {         font-size: 13px;     } } \</style>
+
+\</head>
+
+\<body>
+
+\<div class="container">
+
+```
+<p class="top-text">Ikaw lang ang patutunguhan, palagi.</p>
+
+<h1>11:11, my love ♡</h1>
+
+<p class="subtitle">
+    I have something for you, mahal ko. Tap to open. 
+</p>
+
+<!-- ENVELOPE -->
+
+<button class="envelope-button" id="envelopeButton" aria-label="Open your letter">
+
+    <div class="envelope">
+
+        <div class="back"></div>
+
+        <div class="paper"></div>
+
+        <div class="front"></div>
+
+        <div class="flap"></div>
+
+        <div class="heart-seal">♡</div>
+
+    </div>
+
+    <p class="tap" id="tapText">
+        CLICK TO OPEN YOUR LETTER ♡
+    </p>
+
+</button>
+
+<!-- LOVE LETTER -->
+
+<div class="letter-container" id="letterContainer">
+
+    <div class="letter">
+
+        <p class="letter-date">
+            Happy 11:11 po, my love!!
+        </p>
+
+        <h2>11:11 po, my love!</h2>
+
+        <p>
+            I love you so much po, and I wish you all the best things in life. I also pray and hope for better and higher results po in your exam tomorrow.
+        </p>
+
+        <p>
+            Before this day ends, I just want to say that I'm so proud of you, and congratulations on finishing your exams! You deserve to rest, and you deserve to have a good night's sleep later.
+        </p>
+
+        <p>
+            My love, I love you so much, and I miss you a lot. I'm sorry po for all the times I've been hard to understand. I'm so sorry for my mishaps po, mahal ko. Patawad po.
+        </p>
+
+        <p>
+            Jhed, I wish you well in life, and I pray that you'll succeed in everything you do po. I love you so, so very much po, asawa ko. Mahal na mahal po kita!!!
+        </p>
+
+        <p>
+            GOOD LUCK PO SA PAGRI-REVIEW LATER!! FIGHTING POOO TAYOOO!! 🥺🍀
+        </p>
+
+        <p class="signature">
+            All my love, always. ♡
+        </p>
+
+        <div class="last-line">
+      
+          Kaya this po, my love!!. ♡
+        </div>
+
+    </div>
+
+    <p class="footer">
+        Padayon po, baby! you got this! ♡
+    </p>
+
+</div>
+```
+
+\</div>
+
+\<script>  const envelope = document.getElementById("envelopeButton"); const letter = document.getElementById("letterContainer"); const tapText = document.getElementById("tapText");  function makeHearts() {      const symbols = ["♡", "♥", "✧"];      for (let i = 0; i < 25; i++) {          setTimeout(() => {              const heart = document.createElement("span");              heart.className = "floating";              heart.textContent = symbols[                 Math.floor(Math.random() \* symbols.length)             ];              heart.style.left = Math.random() \* 100 + "vw";              heart.style.fontSize =                 (15 + Math.random() \* 20) + "px";              heart.style.animationDuration =                 (5 + Math.random() \* 4) + "s";              document.body.appendChild(heart);              setTimeout(() => {                 heart.remove();             }, 9500);          }, i \* 120);      } }  envelope.addEventListener("click", function() {      if (envelope.classList.contains("opened")) return;      envelope.classList.add("opened");      tapText.textContent = "A LITTLE LETTER FROM MY HEART TO YOURS ♡";      setTimeout(() => {          letter.classList.add("show");          makeHearts();          setTimeout(() => {             letter.scrollIntoView({                 behavior: "smooth",                 block: "start"             });         }, 200);      }, 700);  });  \</script>
+
+\</body> \</html>
